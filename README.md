@@ -1,5 +1,8 @@
 <p align="center">
-  <img alt="Pin configuration drawing of KXW-2026: Kevin Wang, Mechatronics Engineer, University of Waterloo, B.A.Sc. 2026. Skills: C/C++, Java, MATLAB, RISC-V, OpenCV, PostgreSQL, Flask, React, TypeScript, Python. Interests: full-stack development, machine learning, data science, coding challenges." src="assets/pin-configuration.svg" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pin-configuration-dark.svg">
+    <img alt="Pin configuration drawing of KXW-2026: Kevin Wang, Mechatronics Engineer, University of Waterloo, B.A.Sc. 2026. Skills: C/C++, Java, MATLAB, RISC-V, OpenCV, PostgreSQL, Flask, React, TypeScript, Python. Interests: full-stack development, machine learning, data science, coding challenges." src="assets/pin-configuration-light.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
